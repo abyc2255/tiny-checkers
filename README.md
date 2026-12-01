@@ -1,6 +1,8 @@
 # Tiny Checkers
 
-[![make.fun](https://img.shields.io/badge/make.fun-tiny--checkers-blue)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/abyc2255/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/abyc2255/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
 An 8x8 English draughts engine in a single Python file under 4 KB: alpha-beta
 search with capture quiescence and a transposition table, a fixed 20,000-node
